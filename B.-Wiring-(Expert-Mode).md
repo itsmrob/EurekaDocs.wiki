@@ -1,1 +1,1 @@
-![https://clipart-library.com/image_gallery/n688607.png](Wiring between fields (widgets) and modules.)
+![Wiring fields (also called widgets) and modules.](https://media.istockphoto.com/id/804405616/vector/unplug.jpg?s=612x612&w=0&k=20&c=IwTieCGXxyzc1_bEmf2FMp9FxIP1eMoJ_qSupL7B5vg=)
