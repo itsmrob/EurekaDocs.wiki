@@ -6,3 +6,13 @@ First of all, we are going to begin to define some important terms to understand
 
 1. [¿What is New Eureka?](https://github.com/itsmrob/EurekaDocs/wiki/A.-Introduction#whatis)
 1. [¿What is New Eureka For?](https://github.com/itsmrob/EurekaDocs/wiki/A.-Introduction#whatisfor)
+
+
+# [ ¿What is New Eureka?](whatis)
+
+It is an exclusive IXL software, which allows the development of exercises for students, organizations and companies that are in search of innovation. It uses standardized innovation methodologies. 
+_(Could someone help me to type this? Please)_
+
+# [¿What Is New Eureka for?](#whatisfor)
+
+To develop customized exercises based on a certificated innovation organization. _(Could someone help me to type this as well? Please)_
