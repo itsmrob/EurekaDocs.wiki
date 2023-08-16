@@ -16,3 +16,11 @@ _(Could someone help me to type this? Please)_
 # [¿What Is New Eureka for?](#whatisfor)
 
 To develop customized exercises based on a certificated innovation organization. _(Could someone help me to type this as well? Please)_
+
+# Main concepts inside the Software
+## Organization
+## Workflow 
+## Cohort
+## Group
+## Module
+## Widgets
