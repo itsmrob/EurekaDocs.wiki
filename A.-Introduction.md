@@ -17,7 +17,7 @@ _(Could someone help me to type this? Please)_
 
 To develop customized exercises based on a certificated innovation organization. _(Could someone help me to type this as well? Please)_
 
-# Main concepts inside the Software
+# General concepts inside the Software
 ## Organization
 ## Workflow 
 ## Cohort
