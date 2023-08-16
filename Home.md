@@ -5,3 +5,5 @@ Before beginning, in order for this documentation to be more organized and clean
 Always looking for ways to have updated information. Therefore the last revision was made on Monday, August 14, 2023.
 
 ![EUREKA GUATEMALA](https://img.freepik.com/vetores-premium/ilustracao-vetorial-de-ideia-ou-lampada-eureka_28296-59.jpg)
+
+This software is the property of IXL Center, Inc. Therefore, the information described here is private.
