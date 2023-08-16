@@ -14,3 +14,21 @@ Within Eureka, there are small software components called widgets (as mentioned 
 So, wiring is basically the data connection between widgets, modules and submodules and it works by connecting the data through the inputs and outputs. To better understand, let's look at the following diagram:
 
 ![BASIC W PROCESS](https://github.com/itsmrob/EurekaDocs/assets/36937919/30967a55-f2a0-4e6b-ae36-3980bf750481)
+
+Before start wiring, you must understand new concepts and software options. 
+
+# Wiring Transforms
+## Table Transforms
+## Code Transforms
+# Inputs Menu
+## Module Inputs
+## Module Channels
+## Module Data Sources
+# Module Custom Outputs
+## Developer Side
+# Data Structure and DataTypes
+### Each of the widgets, both inputs and outputs have their own type and data structure based on the structure provided by the Javascript programming language.
+## Data Structure
+## DataTypes
+# Evals and Mustache
+# Safe Mode
