@@ -2,12 +2,14 @@
 
 Before getting started with this topic, you need to have a good understanding of some important concepts in order to connect fields.
 
-# ¿What is wiring and how it works?
+## ¿What is wiring and how it works?
 
 Within Eureka, there are small software components called widgets (as mentioned in the introduction section). These widgets (also called fields) are very important within the software, since they allow the exercises to be built correctly and to share data with each other. Widgets have two very important components which are:
 
 1) **Input:** Basically it is the type of input data that the widget will receive to display in the software. This data can come from another widget or from a custom output.
 2) **Output:** It is the type of data that the widget returns after having been processed within it. This data can be exported within a presentation or to be connected to another widget.
+
+## Summary
 
 So, wiring is basically the data connection between widgets, modules and submodules and it works by connecting the data through the inputs and outputs. To better understand, let's look at the following diagram:
 
