@@ -16,19 +16,66 @@ So, wiring is basically the data connection between widgets, modules and submodu
 ![BASIC W PROCESS](https://github.com/itsmrob/EurekaDocs/assets/36937919/30967a55-f2a0-4e6b-ae36-3980bf750481)
 
 Before start wiring, you must understand new concepts and software options. 
+# Data Structure and DataTypes
+Each of the widgets, both inputs and outputs have their own type and data structure based on the structure provided by the Javascript programming language.
+## DataTypes
 
-# Wiring Transforms
-## Table Transforms
-## Code Transforms
+It's a value representation. In eureka, the most common data types are used such as:
+
+Numbers: Represent numeric values, either integers or decimals.
+```
+const age = 25;
+```
+
+Strings: Represent sequences of characters, such as words or phrases. It's being represented wrapped by quotes. 
+```
+const name = "John";
+```
+Boolean: Represent true or false values.
+```
+const activated = true;
+```
+
+For more details, see Javascript documentation: https://www.w3schools.com/js/js_datatypes.asp
+
+## Data Structure
+Data structures hold the data along with their values. In Eureka you can find two types of Data Structure which are the most used in the software, those are:
+
+**Array**: An array in JavaScript is an ordered collection of elements. Each element can be a value, such as a number, a string, a boolean, or another data type, even another data structure such as objects. See example:
+```
+const output = ['value a', 'value b'] //With strings
+
+const output = [{ _id: '', value: '' }, { _id: '', value: '' }] //With objects
+```
+**Object**: An object in JavaScript is a data structure that allows you to store and organize related information in key-value pairs. Objects are represented by wrapping the key-value with curly brackets See example:
+```
+const source = { _id: '', value: '' }
+```
+
+For more details, see Javascript documentation: https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/
+
+## Summary
+
+To efficiently connect the fields, you need to have a good understanding of these concepts. In the software, a data structure pattern is used in almost all widgets, which are: identifier and value, either for inputs or outputs. For example in the checkbox widget context:
+
+Output:
+```
+[{ _id: 161856565, value: 'Option A' }]
+```
+
+Input (expected data structure): 
+```
+[{ _id: 161856565, value: 'Option A' }]
+```
 # Inputs Menu
 ## Module Inputs
 ## Module Channels
 ## Module Data Sources
+# Wiring Transforms
+## Table Transforms
+## Code Transforms
+
 # Module Custom Outputs
 ## Developer Side
-# Data Structure and DataTypes
-### Each of the widgets, both inputs and outputs have their own type and data structure based on the structure provided by the Javascript programming language.
-## Data Structure
-## DataTypes
 # Evals and Mustache
 # Safe Mode
