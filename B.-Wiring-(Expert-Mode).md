@@ -70,14 +70,15 @@ Input (expected data structure):
 See the following image:
 
 ![Captura de Pantalla 2023-08-24 a la(s) 10 54 47](https://github.com/itsmrob/EurekaDocs/assets/36937919/b38025d4-883f-42bc-8569-f5f2e3639792)
+# Wiring Transforms
+
+## Table Transforms
+## Code Transforms
 
 # Inputs Menu
 ## Module Inputs
 ## Module Channels
 ## Module Data Sources
-# Wiring Transforms
-## Table Transforms
-## Code Transforms
 
 # Module Custom Outputs
 ## Developer Side
